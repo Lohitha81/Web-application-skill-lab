@@ -1,0 +1,6 @@
+{
+  "name": "Digital Detox Scheduler",
+  "description": "A calm, offline-ready evening digital detox scheduler with distraction-free countdowns, screen-free rituals, calendar sync, and streak insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
